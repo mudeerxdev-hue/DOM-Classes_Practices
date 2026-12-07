@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRACTICE 23</title>
+    <script async src="script.js"></script>
+  </head>
+  <body>
+    <form action="" id="studentForm">
+      <!-- <label for="studentName">Name</label>
+      <input type="text" id="studentName" />
+      <br />
+      <button type="submit">Ragister</button> -->
+
+      <!-- <input type="text" id="username" />
+      <button id="showBtn">Submit</button>
+      <p id="result"></p> -->
+
+      <input type="text" id="name" required minlength="3" maxlength="10" />
+      <button type="submit" id="submit">Submit</button>
+      <p id="message"></p>
+      <label>
+        <input type="checkbox" id="terms" />
+        I agree to the terms
+      </label>
+
+      <label>
+        <input type="radio" name="shift" value="Morning" />
+        Morning
+      </label>
+      <label>
+        <input type="radio" name="shift" value="Evening" />
+        Evening
+      </label>
+    </form>
+
+    <select id="course">
+      <option value="">Select a course</option>
+      <option value="web">Web Development</option>
+      <option value="app">App Development</option>
+      <option value="ai">AI Engineering</option>
+    </select>
+  </body>
+</html>

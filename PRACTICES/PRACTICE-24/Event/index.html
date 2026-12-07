@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRACTICE-24 Event Bubbling</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <script async src="script.js"></script>
+  </head>
+  <!-- <style>
+    completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+    li {
+      list-style: none;
+    }
+  </style> -->
+  <body>
+    <div class="parent">
+      Parent
+      <button class="child">Child</button>
+    </div>
+
+    <!-- // Step 2: Event Bubbling -->
+    <div id="outer">
+      <div id="middle">
+        <button id="inner">Click Me</button>
+      </div>
+    </div>
+
+    <!-- Step 6: What is event delegation? -->
+    <ul id="fruits">
+      <li>Mango</li>
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Orange</li>
+    </ul>
+
+    <!-- Step 7: Handle dynamically added elements  -->
+
+    <!-- <input type="text" id="input" /> -->
+    <button id="addTask">Add Task</button>
+    <ul id="taskList">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+    </ul>
+
+    <!-- Step 8: Remove an event listener  -->
+    <button id="myButton">Click Me</button>
+    <button id="removeButton">Remove Listener</button>
+    
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Task List</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 500px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      input,
+      button {
+        padding: 10px;
+        margin: 5px 0;
+      }
+
+      li {
+        padding: 10px;
+        cursor: pointer;
+      }
+
+      .completed {
+        text-decoration: line-through;
+        color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>My Tasks</h1>
+
+    <input id="taskInput" placeholder="Enter a task" />
+    <button id="addButton">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <script>
+      const taskInput = document.querySelector("#taskInput");
+      const addButton = document.querySelector("#addButton");
+      const taskList = document.querySelector("#taskList");
+
+      addButton.addEventListener("click", function () {
+        const taskText = taskInput.value.trim();
+
+        if (taskText === "") {
+          alert("Please enter a task.");
+          return;
+        }
+
+        const li = document.createElement("li");
+        li.textContent = taskText;
+
+        taskList.appendChild(li);
+        taskInput.value = "";
+      });
+
+      taskList.addEventListener("click", function (event) {
+        if (event.target.matches("li")) {
+          event.target.classList.toggle("completed");
+        }
+      });
+    </script>
+  </body>
+</html>
